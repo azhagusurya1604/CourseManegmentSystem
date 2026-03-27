@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Detils</title>
+
+    <style>
+        body {
+            font-family: Arial;
+             background: url("BG.jpg");
+        }
+
+        h1 {
+            text-align: center;
+            color: white;
+        }
+
+        table {
+            width: 70%;
+            margin: 40px auto;
+            border-collapse: collapse;
+            background: rgb(247, 255, 209);
+           
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: center;
+            border: 1px solid #000000;
+        }
+
+        th {
+            background: #e7df6d;
+            color: rgb(0, 0, 0);
+        }
+    </style>
+
+    <script src="script.js"></script>
+</head>
+
+<body>
+
+<h1>About yours</h1> 
+
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>course</th>
+           
+        </tr>
+    </thead>
+
+    <tbody id="ourDetiles"></tbody>
+</table>
+
+<script>
+    window.onload = function () {
+        showDetails(); // ✅ correct
+    }
+
+    function showDetails() {
+        fetch("http://localhost:8080/course/detils")
+            .then(response => response.json())
+            .then(students => {
+                const dataTable = document.getElementById("ourDetiles");
+
+                dataTable.innerHTML = "";
+
+                students.forEach(student => {
+                    let row = `<tr>
+                        <td>${student.name}</td>
+                        <td>${student.email}</td>
+                        <td>${student.courseName}</td>
+                    </tr>`;
+
+                    dataTable.innerHTML += row;
+                });
+            });
+    }
+</script>
+
+</body>
+</html>

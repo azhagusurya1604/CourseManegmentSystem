@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Courses</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: url("BG.jpg");
+        }
+
+        h1 {
+            text-align: center;
+            color: white;
+        }
+
+        table {
+            width: 70%;
+            margin: 40px auto;
+            border-collapse: collapse;
+            background: white;
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: center;
+            border: 1px solid #ddd;
+        }
+
+        th {
+            background: #007BFF;
+            color: white;
+        }
+    </style>
+
+    <script src="script.js"></script>
+</head>
+
+<body>
+
+<h1>Course Details</h1>
+
+<table>
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Course</th>
+            <th>Trainer</th>
+            <th>Duration</th>
+        </tr>
+    </thead>
+
+    <tbody id="coursetable"></tbody>
+</table>
+
+<script>
+    window.onload = function () {
+        showCourses(); // ✅ correct
+    }
+</script>
+
+</body>
+</html>

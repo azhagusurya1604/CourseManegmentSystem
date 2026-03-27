@@ -1,0 +1,63 @@
+<html>
+    <head>
+        <title>REGISTRSTION</title>
+          <style>
+        body {
+            font-family: Arial, sans-serif;
+             background: url("BG.jpg");
+            text-align: center;
+        }
+
+        form {
+             background: linear-gradient(135deg, #beba89be, #ffffff);
+            padding: 20px;
+            margin: 50px auto;
+            width: 300px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+
+        button {
+            background-color: #9f9878;
+            color: rgb(2, 5, 4);
+            padding: 10px;
+            border: none;
+            width: 100%;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #49afc6;
+        }
+    </style>
+    </head>
+    <body>
+        
+        <h2>Choose an exciting career!</h2>
+        <form action="http://localhost:8080/course/detils "  method="post">
+
+            <label for="name"> Enter your name :</label>
+            <input type="text" name="name"><br><br>
+
+            <label for="email"> Enter your Email :</label>
+            <input type="email" name="email"><br><br>
+
+            <label for="course">Choose your course :</label>
+            <select name="courseName" id="course">
+            <option value="java"> java</option>
+            <option value="python">python</option>
+            <option value="javaScript">javaScript</option>
+            <option value="c++">c++</option>
+            </select>
+            <br><br>
+            <button type="submit">submit</button>
+        </form>
+    </body>
+</html>
